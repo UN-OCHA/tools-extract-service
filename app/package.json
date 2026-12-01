@@ -17,7 +17,7 @@
     "debug": "3.1.0",
     "express": "^5.2.1",
     "express-validator": "^6.15.0",
-    "glob": "^14.0.4",
+    "glob": "^14.0.6",
     "ip-address": "^10.7.4",
     "kind-of": "^6.0.3",
     "method-override": "^3.0.0",
