@@ -27,8 +27,7 @@
     "pm2": "^7.1.4",
     "puppeteer": "^26.0.0",
     "puppeteer-extra": "^3.3.6",
-    "puppeteer-extra-plugin-stealth": "^2.11.2",
-    "puppeteer-extra-plugin-user-preferences": "^2.4.1"
+    "puppeteer-extra-plugin-user-preferences": "^2.3.3"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.1.0",
