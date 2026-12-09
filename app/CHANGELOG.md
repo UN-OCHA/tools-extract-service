@@ -2,10 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.6.1](https://github.com/UN-OCHA/tools-extract-service/compare/v1.6.0...v1.6.1) (2026-12-09)
+
+
 ### Bug Fixes
 
-* **security:** Build a release with the new NodeJS release. ([Wednesday, November 11, 2026 Security Releases](https://nodejs.org/en/blog/vulnerability/november-2026-security-releases))
-* **bug:** Parse the correct URL param, do not crash on debug. ([85a728c](https://github.com/UN-OCHA/tools-extract-service/commit/85a728cd0462cb02a41354eac41680967b440769))
+* build(deps): bump ws and pm2 ([PR 80](https://github.com/UN-OCHA/tools-extract-service/pull/80))
+* build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 ([PR 79](https://github.com/UN-OCHA/tools-extract-service/pull/79))
+* build(deps): bump minimatch from 11.0.5 to 11.0.10 ([PR 78](https://github.com/UN-OCHA/tools-extract-service/pull/78))
+* build(deps): bump glob from 14.0.4 to 14.0.6 ([PR 77](https://github.com/UN-OCHA/tools-extract-service/pull/77))
+* **security:** Bump puppeteer to v26.0.0. ([4dd1763](https://github.com/UN-OCHA/tools-extract-service/commit/4dd17634ddac5bc4fdd0b44baab2b8df4ed7b472))
+* **security:** Force a major version bump of puppeteer-extra-plugin-user-preferences. ([8fa6982](https://github.com/UN-OCHA/tools-extract-service/commit/8fa6982e11371daad49984967aac65cf4fa473b8))
 
 ### [1.5.6](https://github.com/UN-OCHA/tools-extract-service/compare/v1.5.3...v1.5.6) (2026-11-16)
 
