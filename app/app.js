@@ -19,7 +19,6 @@ const os = require('os');
 const path = require('path');
 const puppeteer = require('puppeteer-extra');
 const puppeteerPrefs = require('puppeteer-extra-plugin-user-preferences');
-const puppeteerStealth = require('puppeteer-extra-plugin-stealth');
 const { query, validationResult } = require('express-validator');
 const { Semaphore } = require('await-semaphore');
 const timers = require('node:timers/promises');
@@ -106,7 +105,6 @@ let browserWSEndpoint = '';
 
 async function connectPuppeteer() {
   let browser;
-  puppeteer.use(puppeteerStealth());
   puppeteer.use(puppeteerPrefs({
     userPrefs: {
       download: {
